@@ -9,3 +9,8 @@ Ejecución:
 
 Ejecuta la clase Main para iniciar el programa.
 Sigue las instrucciones en pantalla para interactuar con el sistema de administración de citas.
+Crear un JAR ejecutable:
+
+Desde tu IDE, exporta el proyecto como un archivo JAR ejecutable.
+Asegúrate de incluir todas las clases y recursos necesarios.
+Guarda el archivo JAR.
